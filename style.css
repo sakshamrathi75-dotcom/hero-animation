@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0d0d0d;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.hero {
+  height: 200vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITLE */
+.title {
+  font-size: 42px;
+  letter-spacing: 14px;
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.stat {
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.stat h2 {
+  color: #00ffcc;
+  font-size: 30px;
+}
+
+.stat p {
+  font-size: 14px;
+}
+
+/* IMAGE */
+.image-wrapper {
+  margin-top: 50px;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 400px;
+  border-radius: 20px;
+}
